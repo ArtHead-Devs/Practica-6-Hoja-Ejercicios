@@ -75,7 +75,7 @@ En equipos ARM, el fichero es `muscle-aarch64.v5.3`.
    uv run python -m nbconvert --to notebook --execute --inplace ejercicios.ipynb
    ```
 
-BLAST solo se lanza si no existe `resultados/blast_orexina_a.xml` (tarda unos minutos). MUSCLE se ejecuta cada vez. Las estructuras y secuencias de `datos/` se descargaron de la web del RCSB PDB.
+BLAST solo se lanza si no existe `resultados/blast_orexina_a.xml` (tarda unos minutos). MUSCLE se ejecuta cada vez. Las estructuras y secuencias de `datos/` se descargan del RCSB PDB solo si no están.
 
 GitHub no muestra las vistas 3D: para verlas hay que abrir el cuaderno en Jupyter o VS Code.
 
