@@ -37,7 +37,24 @@ Resolución de la Hoja de Ejercicios 5 de la asignatura **Bioinformática en lab
 
 ## Instalación de MUSCLE
 
-MUSCLE es un ejecutable independiente, no una librería de Python. Se descarga de <https://github.com/rcedgar/muscle/releases/tag/v5.3> y se guarda **fuera del repositorio**, por ejemplo en `C:/dev/BIOINFORMATICA/muscle/`.
+MUSCLE es un ejecutable independiente, no una librería de Python. Se descarga de <https://github.com/rcedgar/muscle/releases/tag/v5.3> y se guarda **fuera del repositorio**.
+
+### Windows
+
+1. Descarga [`muscle-win64.v5.3.exe`](https://github.com/rcedgar/muscle/releases/download/v5.3/muscle-win64.v5.3.exe).
+2. Guárdalo en una carpeta, por ejemplo `C:/dev/BIOINFORMATICA/muscle/`.
+3. Comprueba que funciona: `C:/dev/BIOINFORMATICA/muscle/muscle-win64.v5.3.exe -version`.
+
+### Linux
+
+```bash
+mkdir -p ~/muscle
+curl -L -o ~/muscle/muscle https://github.com/rcedgar/muscle/releases/download/v5.3/muscle-linux-x86.v5.3
+chmod +x ~/muscle/muscle
+~/muscle/muscle -version
+```
+
+En equipos ARM, el fichero es `muscle-aarch64.v5.3`.
 
 ## Instalación y ejecución
 
