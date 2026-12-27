@@ -21,7 +21,6 @@ Resolución de la Hoja de Ejercicios 5 de la asignatura **Bioinformática en lab
 .
 ├── datos/                      Estructuras (mmCIF) y secuencias (FASTA) del RCSB PDB
 ├── resultados/                 Salidas de BLAST (XML) y árboles (newick)
-├── Ejemplos_08_Estructuras/    Cuaderno y estructuras de ejemplo vistos en clase
 ├── T06 - ... Hoja de Ejercicios 5.pdf   Enunciado
 ├── ejercicios.ipynb            Cuaderno con la resolución
 ├── pyproject.toml              Dependencias
