@@ -7,7 +7,6 @@ requires-python = ">=3.12"
 dependencies = [
     "biopython>=1.89",
     "matplotlib>=3.11.2",
-    "pandas>=3.1.2",
     "py3dmol>=3.0.0",
     "python-dotenv>=1.2.5",
 ]
