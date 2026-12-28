@@ -1,0 +1,19 @@
+[project]
+name = "practica-6-hoja-ejercicios-5"
+version = "0.1.0"
+description = "Estructuras 3D de proteínas con Biopython"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "biopython>=1.89",
+    "matplotlib>=3.11.2",
+    "py3dmol>=3.0.0",
+    "python-dotenv>=1.2.5",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "nbconvert>=7.18.0",
+    "nbformat>=5.11.1",
+]
