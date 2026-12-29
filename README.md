@@ -90,7 +90,7 @@ GitHub no muestra las vistas 3D: para verlas hay que abrir el cuaderno en Jupyte
 
 - Hemoglobina: distancia O-O de 22.228 Å, diedro N-CA-C-O de -25.67° y centro de masas en (14.434, 2.012, 13.187).
 - Lisozima: 1102 átomos (del N de LYS 1 al O de HOH 230), ángulo N-CA-C de 118.36° y átomo central en PRO 70 de la cadena A.
-- Orexinas: 42.4 % de similitud (posiciones idénticas) en el alineamiento global.
+- Orexinas: 42.4 % de identidad y 51.5 % de similitud (BLOSUM62) en el alineamiento global.
 - La orexina-A tiene la mayor distancia entre átomos: 36.60 Å frente a 34.73 Å.
 
 ## Licencia
